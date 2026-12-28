@@ -4,6 +4,8 @@
 
 A Chrome extension I built that finds the videos on a web page and saves them to your computer.
 
+<p align="center"><img src="assets/screenshot.png" alt="The extension popup listing two videos found on the page, with a quality menu set to 1080p and Download buttons" width="417"></p>
+
 ## What it does
 
 - **Finds videos for you:** a number on the icon shows how many were found on the page.
@@ -15,7 +17,7 @@ A Chrome extension I built that finds the videos on a web page and saves them to
 
 1. Open a page with a video and start playing it.
 2. Click the extension's icon.
-3. Pick a video and save it.
+3. Pick a video, choose the quality if there is a menu, and click **Download**.
 
 ## Limits
 
