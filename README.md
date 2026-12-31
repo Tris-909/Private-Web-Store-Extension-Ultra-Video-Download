@@ -2,7 +2,7 @@
 
 <h1 align="center">Private Web Store Extension: Ultra Video Download</h1>
 
-A Chrome extension I built that finds the videos on a web page and saves them to your computer.
+A Chrome extension I built that finds the videos on a web page and saves them to your computer. Any websites if you can watch you can download, except Netflix due to their high level of encrypton, this tool allows you to download Youtube, Tiktok, Insta and many other sources. This is a banned tool, too dangerous to pass around so code is private, normal AI won't be able to do build this, you need to know your crafts.
 
 <p align="center"><img src="assets/screenshot.png" alt="The extension popup listing two videos found on the page, with a quality menu set to 1080p and Download buttons" width="417"></p>
 
