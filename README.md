@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/icon.png" alt="Extension icon" width="96"></p>
 
-<h1 align="center">Private Web Store Extension: Ultra Video Download</h1>
+<h1 align="center">Private Web Store Extension: Ultra Video Download, Ad blockers, Trace Erasers</h1>
 
 A Chrome extension I built that finds the videos on a web page and saves them to your computer FOR FREE even when you can't find the download button with highest qualities. It also blocks multiple kind of ads. It also protects privacy and reject websites to track your movements.
 
